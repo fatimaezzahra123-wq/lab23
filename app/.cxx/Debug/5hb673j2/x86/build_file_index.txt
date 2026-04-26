@@ -1,0 +1,1 @@
+C:\Users\hp\AndroidStudioProjects\LAB22_DEVEL\app\src\main\cpp\CMakeLists.txt

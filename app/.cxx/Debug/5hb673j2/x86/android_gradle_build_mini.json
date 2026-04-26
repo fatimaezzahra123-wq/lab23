@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "C:\\Users\\hp\\AndroidStudioProjects\\LAB22_DEVEL\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\hp\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\hp\\AndroidStudioProjects\\LAB22_DEVEL\\app\\.cxx\\Debug\\5hb673j2\\x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\hp\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\hp\\AndroidStudioProjects\\LAB22_DEVEL\\app\\.cxx\\Debug\\5hb673j2\\x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "native-lib::@6890427a1f51a3e7e1df": {
+      "artifactName": "native-lib",
+      "abi": "x86",
+      "output": "C:\\Users\\hp\\AndroidStudioProjects\\LAB22_DEVEL\\app\\build\\intermediates\\cxx\\Debug\\5hb673j2\\obj\\x86\\libnative-lib.so",
+      "runtimeFiles": []
+    }
+  }
+}

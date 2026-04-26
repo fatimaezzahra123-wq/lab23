@@ -1,0 +1,7 @@
+[
+{
+  "directory": "C:/Users/hp/AndroidStudioProjects/LAB22_DEVEL/app/.cxx/Debug/5hb673j2/x86",
+  "command": "C:\\Users\\hp\\AppData\\Local\\Android\\Sdk\\ndk\\28.2.13676358\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=i686-none-linux-android31 --sysroot=C:/Users/hp/AppData/Local/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dnative_lib_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++14 -fno-limit-debug-info  -fPIC -o CMakeFiles\\native-lib.dir\\native-lib.cpp.o -c C:\\Users\\hp\\AndroidStudioProjects\\LAB22_DEVEL\\app\\src\\main\\cpp\\native-lib.cpp",
+  "file": "C:\\Users\\hp\\AndroidStudioProjects\\LAB22_DEVEL\\app\\src\\main\\cpp\\native-lib.cpp"
+}
+]

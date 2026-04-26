@@ -1,0 +1,11 @@
+# ninja log v5
+3737	5342	7985699177110477	C:/Users/hp/AndroidStudioProjects/LAB22_DEVEL/app/build/intermediates/cxx/Debug/5hb673j2/obj/x86_64/liblab22_devel.so	f83acfd69019a6e4
+1	3651	7985699160059004	CMakeFiles/lab22_devel.dir/native-lib.cpp.o	274d8ba70d0b67a8
+1	3289	7985707024491808	CMakeFiles/native-lib.dir/native-lib.cpp.o	a7daded4e7ca4906
+3290	4817	7985707039105646	C:/Users/hp/AndroidStudioProjects/LAB22_DEVEL/app/build/intermediates/cxx/Debug/5hb673j2/obj/x86_64/libnative-lib.so	c1d61bf1ffb3a3f9
+6	1208	7985714950171521	CMakeFiles/native-lib.dir/native-lib.cpp.o	a7daded4e7ca4906
+1208	1637	7985714954398487	C:/Users/hp/AndroidStudioProjects/LAB22_DEVEL/app/build/intermediates/cxx/Debug/5hb673j2/obj/x86_64/libnative-lib.so	c1d61bf1ffb3a3f9
+11	1178	7985736799448104	CMakeFiles/native-lib.dir/native-lib.cpp.o	a7daded4e7ca4906
+1179	1600	7985736803637346	C:/Users/hp/AndroidStudioProjects/LAB22_DEVEL/app/build/intermediates/cxx/Debug/5hb673j2/obj/x86_64/libnative-lib.so	c1d61bf1ffb3a3f9
+15	1693	7989192841208606	CMakeFiles/native-lib.dir/native-lib.cpp.o	a7daded4e7ca4906
+1694	2173	7989192846088955	C:/Users/hp/AndroidStudioProjects/LAB22_DEVEL/app/build/intermediates/cxx/Debug/5hb673j2/obj/x86_64/libnative-lib.so	c1d61bf1ffb3a3f9
